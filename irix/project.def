@@ -1,0 +1,5 @@
+
+
+dir SRC=../src *.c
+
+lib SDL2_net SRC
